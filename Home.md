@@ -1,4 +1,5 @@
-Welcome to the sdl2ui wiki! Currently I am making the library compliant with SDL2.0
+Welcome to the sdl2ui wiki! Currently I am NOT making the library compliant anymore with SDL2.0, that's too slow.
+Soon there will be a big update with 2D scroll dialogs where each row scrolls by itself. Also interface files may be added.
 Some missing files, they will also be added to the archive.. although they are from other open source projects.
 
 Some Features:
